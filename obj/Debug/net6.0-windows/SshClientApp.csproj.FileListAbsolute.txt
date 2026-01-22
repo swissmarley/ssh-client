@@ -1,0 +1,5 @@
+\\wsl.localhost\Ubuntu\home\swissmarley\ssh-client\src\SshClientApp\obj\Debug\net6.0-windows\SshClientApp.csproj.AssemblyReference.cache
+\\wsl.localhost\Ubuntu\home\swissmarley\ssh-client\src\SshClientApp\obj\Debug\net6.0-windows\SshClientApp.GeneratedMSBuildEditorConfig.editorconfig
+\\wsl.localhost\Ubuntu\home\swissmarley\ssh-client\src\SshClientApp\obj\Debug\net6.0-windows\SshClientApp.AssemblyInfoInputs.cache
+\\wsl.localhost\Ubuntu\home\swissmarley\ssh-client\src\SshClientApp\obj\Debug\net6.0-windows\SshClientApp.AssemblyInfo.cs
+\\wsl.localhost\Ubuntu\home\swissmarley\ssh-client\src\SshClientApp\obj\Debug\net6.0-windows\SshClientApp.csproj.CoreCompileInputs.cache
